@@ -1,0 +1,23 @@
+rl_navigation_node:
+  ros__parameters:
+    # ── Cinématique robot ─────────────────────────────────────────────────
+    max_linear_vel: 0.9        # m/s
+    max_angular_vel: 1.2       # rad/s
+
+    # ── Lidar ─────────────────────────────────────────────────────────────
+    lidar_max_range: 10.0      # m
+
+    # ── Carte SLAM locale ─────────────────────────────────────────────────
+    map_resolution: 0.1        # m/cellule
+    map_size: 1000             # cellules (100 m × 100 m)
+
+    # ── Apprentissage ─────────────────────────────────────────────────────
+    state_dim: 42
+    episode_max: 1200          # pas avant timeout
+    update_interval: 256       # pas entre chaque update PPO
+
+    # ── Persistance ───────────────────────────────────────────────────────
+    save_dir: "~/.ros/rl_nav"  # chemin de sauvegarde modèle + carte
+
+    # ── Simulation ────────────────────────────────────────────────────────
+    use_sim_time: true

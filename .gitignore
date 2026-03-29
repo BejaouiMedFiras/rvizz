@@ -1,0 +1,16 @@
+# ROS2 folders
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Large generated files
+*.db
+*.pkl
+*.log
